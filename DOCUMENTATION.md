@@ -1,0 +1,16 @@
+•README file:
+-Project Title:Book rent System
+-Motivation
+-Build Status
+-Code styles
+-ScreenShots
+-Tech/Framework Used:We used Laravel framework
+-Features
+-Code Examples
+-Installation
+-API Reference
+-Tests
+-How to use?
+-Contribute
+-Credits
+-License
